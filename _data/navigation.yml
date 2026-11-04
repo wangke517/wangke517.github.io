@@ -1,0 +1,14 @@
+# Main navigation links
+
+main:
+  - title: "About"
+    url: "/#about"
+
+  - title: "News"
+    url: "/#news"
+
+  - title: "Experience"
+    url: "/#experience"
+
+  - title: "Publications"
+    url: "/#publications"
