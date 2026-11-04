@@ -39,6 +39,17 @@
       font-weight: 400;
       color: #ca6f6f;
     }
+
+    .profile-highlight {
+      color: #ca6f6f !important;
+      font-weight: 400;
+    }
+
+    .news-venue {
+      color: #4c6a94;
+      font-weight: 600;
+      font-style: italic;
+    }
   
     .experience-card {
         display: flex;
@@ -106,6 +117,11 @@
     }
     .publication-card i {
         color: #6b7280;
+    }
+
+    .publication-card .author-self {
+        color: #ca6f6f !important;
+        font-weight: 700;
     }
 
     .pub-badge {
