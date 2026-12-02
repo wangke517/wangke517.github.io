@@ -15,6 +15,7 @@ Hi! I am a Ph.D. student in Cyberspace Security at the College of Computer Scien
 
 <div class="news-box">
   <ul class="news-list">
+    <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 My master's thesis was recognized as an Outstanding Master's Thesis of Zhejiang Province.</li>
     <li><span class="news-date"><em>2026.05</em></span> 🎉🎉 Our work was accepted by <span class="news-venue">IJCAI 2026</span>.</li>
     <li><span class="news-date"><em>2025.09</em></span> 📚📚 I began my Ph.D. studies at the National University of Defense Technology.</li>
     <li><span class="news-date"><em>2025.06</em></span> 🎓🎓 I graduated with a master's degree and was recognized as both a Provincial Outstanding Graduate and a University Outstanding Graduate.</li>
